@@ -1,53 +1,59 @@
 {
  "brand": "DPP - Sales MyRepublic Padang",
- "sales": "Nama Sales",
- "wa": "",
+ "sales": "Dimas Putra Pratama",
+ "wa": "628137324412",
  "logo": "/assets/logo.svg",
- "verified": false,
+ "verified": true,
  "ppn": 11,
- "inst": 150000,
+ "inst": 0,
  "denda": 25000,
  "tempo": "Setiap tanggal 20 (ubah di Admin)",
  "tpl": "Halo {sales}, saya {nama} ingin memesan paket {paket} (Rp {harga}/bulan).\nAlamat: {alamat}, Kec. {area}\nNo. WA: {wa}",
  "paket": [
   {
-   "n": "Hemat",
-   "s": "30 Mbps",
-   "h": 150000,
-   "d": "1–3 perangkat, browsing dan streaming ringan",
-   "rw": {
-    "m1": 20000,
-    "m2": 20000,
-    "m3": 50000
-   },
-   "ln": "Reguler",
-   "inc": false
-  },
-  {
-   "n": "Keluarga",
-   "s": "50 Mbps",
-   "h": 220000,
-   "d": "4–6 perangkat, sekolah online dan streaming",
-   "rw": {
-    "m1": 20000,
-    "m2": 20000,
-    "m3": 50000
-   },
-   "ln": "Reguler",
-   "inc": false
-  },
-  {
-   "n": "Kerja & Gaming",
+   "n": "Air100 Hemat",
    "s": "100 Mbps",
-   "h": 320000,
-   "d": "Banyak perangkat, WFH, video call, gaming",
+   "h": 100000,
+   "hr": 115000,
+   "inc": false,
+   "ln": "Air100",
+   "chan": "Vidio Starter",
+   "d": "Kecepatan download hingga 100 Mbps. Tinggal colok listrik, tanpa instalasi kabel.",
    "rw": {
     "m1": 20000,
     "m2": 20000,
     "m3": 50000
-   },
-   "ln": "Reguler",
-   "inc": false
+   }
+  },
+  {
+   "n": "Air100 Keluarga",
+   "s": "100 Mbps",
+   "h": 120000,
+   "hr": 135000,
+   "inc": false,
+   "ln": "Air100",
+   "chan": "Vidio Basic",
+   "d": "Kecepatan download hingga 100 Mbps. Tinggal colok listrik, tanpa instalasi kabel.",
+   "rw": {
+    "m1": 20000,
+    "m2": 20000,
+    "m3": 50000
+   }
+  },
+  {
+   "n": "Air100 Prima",
+   "s": "100 Mbps",
+   "h": 130000,
+   "hr": 145000,
+   "inc": false,
+   "ln": "Air100",
+   "chan": "Vidio Platinum",
+   "d": "Kecepatan download hingga 100 Mbps. Tinggal colok listrik, tanpa instalasi kabel.",
+   "rw": {
+    "m1": 20000,
+    "m2": 20000,
+    "m3": 50000
+   }
   }
  ],
  "area": [
@@ -214,12 +220,34 @@
  "prov": "Sumatera Barat",
  "kab": "Kota Padang",
  "lines": [
-  "Reguler"
+  "Air100"
  ],
  "net": {
   "ext": 2.5,
   "buf": 150
  },
  "odp": [],
- "jalur": []
+ "jalur": [],
+ "chan": [
+  {
+   "n": "Vidio Starter",
+   "c": 27,
+   "d": "27 tayangan hiburan"
+  },
+  {
+   "n": "Vidio Basic",
+   "c": 44,
+   "d": "44 tayangan hiburan"
+  },
+  {
+   "n": "Vidio Platinum",
+   "c": 61,
+   "d": "61 tayangan hiburan"
+  }
+ ],
+ "modem": {
+  "beli": 850000,
+  "depo": 200000,
+  "promo": true
+ }
 }
